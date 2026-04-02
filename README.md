@@ -36,6 +36,7 @@ I focus on three domains: **mathematics**, **programming**, and **finance**.
 - Created classification variants of traditional ML signals
 - Utilized Taylor expansions for carry vs. repricing decomposition for value signals
 - Built neural network momentum signal that learns optimal weights for previous returns rather than taking a naive momentum signal
+- Implemented return decomposition using SHAP values for model interpretability and attribution of signal contributions
 
 ### 🎓 Masters Thesis — 9.0 / 10.0
 
